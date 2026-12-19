@@ -1,0 +1,24 @@
+/* Behaviour the original handled in Framer's runtime */
+html { scroll-behavior: smooth; }
+
+/* Home: project cards */
+.framer-y2uAZ { transition: box-shadow .6s cubic-bezier(.12,.23,.5,1); }
+.framer-y2uAZ .framer-1lg8a8g { transition: transform .6s cubic-bezier(.12,.23,.5,1); }
+.framer-y2uAZ:hover { box-shadow: -10px 10px 20px 0 rgba(0,0,0,.25) !important; }
+.framer-y2uAZ:hover .framer-1lg8a8g { transform: scale(1.03) !important; }
+
+/* Klecto: accordions */
+.framer-1mv6t94[hidden] { display: none !important; }
+.framer-PfyT4.framer-k0zuxq { transition: background-color .4s; }
+.framer-PfyT4.framer-v-bxipx0:hover { background-color: rgb(247,247,247) !important; }
+.framer-PfyT4 .framer-od3crg { transition: transform .8s cubic-bezier(.3,1.35,.5,1); }
+.framer-PfyT4.framer-v-k0zuxq .framer-od3crg { transform: rotate(45deg) !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+.m-br { display: none; }
+
+/* Home: a card with the "hidden" attribute is not shown. Remove the attribute in index.html to bring it back. */
+[data-framer-name="Work Cards"] [hidden] { display: none !important; }
